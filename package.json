@@ -1,0 +1,12 @@
+{
+  "name": "carbon-day",
+  "private": true,
+  "description": "A Day in Your Carbon Life — class project site (static, no build). Dev tooling only.",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "e2e": "node tests/e2e.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "1.48.2"
+  }
+}

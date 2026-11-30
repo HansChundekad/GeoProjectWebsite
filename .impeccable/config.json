@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "border-accent-on-rounded",
+        "value": "*",
+        "files": [
+          "css/style.css"
+        ],
+        "createdAt": "2026-11-30T18:23:24.825Z",
+        "reason": "Claude triage: L65 is the speech-bubble tail (.bubble p::after), a skewed square whose two ink borders draw the tail outline, not an accent border on a rounded card"
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Build instructions</title>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;800;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{width:1440px;height:900px;overflow:hidden;background:#7cc6f2;font-family:Rubik,sans-serif;color:#111}
+body{background-image:linear-gradient(#6bb7e6 1px,transparent 1px),linear-gradient(90deg,#6bb7e6 1px,transparent 1px);background-size:40px 40px}
+.num{position:absolute;left:80px;top:40px;font:900 260px/1 Rubik;color:#fff;-webkit-text-stroke:6px #111}
+h1{position:absolute;left:84px;top:330px;font:900 92px/.95 Rubik;letter-spacing:-.02em}
+h1 small{display:block;font:800 40px Rubik}
+.sub{position:absolute;left:86px;top:560px;width:560px;font:500 28px/1.35 Rubik;background:#fff;border:4px solid #111;padding:16px 22px}
+.btn{position:absolute;left:86px;top:720px;background:#e3262f;color:#fff;border:4px solid #111;font:800 32px Rubik;padding:16px 30px;border-radius:8px}
+.call{position:absolute;right:60px;top:50px;background:#fff;border:4px solid #111;padding:16px 20px;width:300px}
+.call b{font:800 22px Rubik}
+.row{display:flex;gap:12px;align-items:center;margin-top:12px;font:800 22px Rubik}
+.brk{width:56px;height:30px;border:3px solid #111;border-radius:3px;position:relative}
+.brk:before,.brk:after{content:"";position:absolute;top:-10px;width:16px;height:9px;border:3px solid #111;border-bottom:0;background:inherit}
+.brk:before{left:6px}.brk:after{right:6px}
+</style></head><body>
+<div class="num">1</div>
+<h1><small>A Day in Your</small>Carbon Life</h1>
+<p class="sub">Every choice Spencer makes today adds carbon to the air. Let's follow where it goes.</p>
+<div class="btn">Start your day →</div>
+<div class="call"><b>Today's parts</b>
+  <div class="row"><span class="brk" style="background:#9a97a8"></span>× 0 kg CO₂</div>
+  <div class="row"><span class="brk" style="background:#ffcf1a"></span>Spencer ×1</div>
+</div>
+<svg viewBox="0 0 400 600" style="position:absolute;left:820px;top:230px;width:400px" aria-hidden="true">
+  <g stroke="#111" stroke-width="5" stroke-linejoin="round">
+    <rect x="120" y="440" width="70" height="140" fill="#26408b"/><rect x="210" y="440" width="70" height="140" fill="#26408b"/>
+    <rect x="110" y="270" width="180" height="170" fill="#ff5d73"/>
+    <rect x="50" y="280" width="60" height="140" fill="#ff5d73"/>
+    <rect x="290" y="130" width="60" height="150" fill="#ff5d73" transform="rotate(-10 320 280)"/>
+    <rect x="300" y="80" width="50" height="50" fill="#8d5524"/>
+    <rect x="58" y="420" width="44" height="40" fill="#8d5524"/>
+    <rect x="150" y="230" width="100" height="40" fill="#7a4a1f"/>
+    <rect x="120" y="80" width="160" height="150" fill="#8d5524"/>
+    <rect x="112" y="56" width="176" height="44" fill="#1d1a2f"/>
+    <rect x="150" y="30" width="30" height="26" fill="#1d1a2f"/><rect x="220" y="30" width="30" height="26" fill="#1d1a2f"/>
+  </g>
+  <rect x="160" y="130" width="16" height="22" fill="#111"/><rect x="224" y="130" width="16" height="22" fill="#111"/>
+  <path d="M160 180 h80 v14 h-80z" fill="#111"/>
+  <path d="M370 40 l-20 30" stroke="#111" stroke-width="5" stroke-dasharray="8 6"/>
+</svg>
+</body></html>

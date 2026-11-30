@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Day in Your Carbon Life</title>
+<meta name="description" content="Play as Spencer, a college student, and follow the carbon from one day through the carbon cycle.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app" id="app" data-step="hero">
+  <div class="stage-wrap">
+    <svg id="stage" class="stage" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" role="group" aria-label="Carbon cycle stage"></svg>
+  </div>
+
+  <div class="counter" id="counter" hidden>
+    <span class="counter__label" id="counterLabel"></span>
+    <span class="counter__num"><span id="counterKg">0.0</span><span class="counter__unit" id="counterUnit"></span></span>
+    <span class="counter__eq" id="counterEq"></span>
+  </div>
+  <p class="sr-only" id="live" aria-live="polite"></p>
+
+  <main class="card" id="card" tabindex="-1"></main>
+
+  <nav class="controls" id="controls" aria-label="Step controls">
+    <button type="button" class="btn btn--ghost" id="backBtn"></button>
+    <span class="demo-ind" id="demoInd" hidden></span>
+    <button type="button" class="btn btn--ink" id="nextBtn"></button>
+  </nav>
+
+  <footer class="foot">
+    <button type="button" class="foot__link" id="sourcesBtn"></button>
+    <button type="button" class="foot__link" id="aboutBtn"></button>
+  </footer>
+
+  <div class="tip" id="tip" role="tooltip" hidden></div>
+
+  <dialog class="panel" id="panel" aria-labelledby="panelTitle">
+    <div class="panel__inner">
+      <button type="button" class="panel__close btn btn--ghost" id="panelClose"></button>
+      <div id="panelBody"></div>
+    </div>
+  </dialog>
+</div>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/state.js"></script>
+<script src="js/stage.js"></script>
+<script src="js/spencer.js"></script>
+<script src="js/glossary.js"></script>
+<script src="js/counter.js"></script>
+<script src="js/cycle.js"></script>
+<script src="js/bathtub.js"></script>
+<script src="js/scenes.js"></script>
+<script src="js/results.js"></script>
+<script src="js/demo.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

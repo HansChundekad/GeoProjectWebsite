@@ -1,5 +1,5 @@
 /* Presenter mode. ?demo=1 plays demoScript on its own; ?demo=1&manual=1 waits for the presenter
-   (Right / Space next, Left back, R restart). The step indicator shows only in demo mode. */
+   (Right / Space next, Left back, R restart). The step indicator shows in every mode. */
 (function () {
   "use strict";
   /* how long each step (or sub-step) stays up in automatic demo, in ms */

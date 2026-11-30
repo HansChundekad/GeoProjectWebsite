@@ -262,12 +262,12 @@
 
     updateControls() {
       const t = this.type();
-      this.controls.hidden = t === "hero" && !isDemo;
+      this.controls.hidden = false;
       this.backBtn.disabled = this.idx === 0 && this.sub === 0;
       const last = this.idx === this.steps.length - 1 && this.sub >= this.subMax() - 1;
       this.nextBtn.disabled = last || (!isDemo && t === "pick" && !this.picks[this.step().scene]);
       this.nextBtn.textContent = U.next + " →";
-      if (isDemo) {
+      {
         this.ind.hidden = false;
         const n = this.subMax();
         this.ind.innerHTML = `<span>${this.idx + 1} / ${this.steps.length}</span>` +
